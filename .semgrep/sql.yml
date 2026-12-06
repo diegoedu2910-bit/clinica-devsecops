@@ -7,10 +7,4 @@ rules:
     pattern-sources:
       - pattern: req.$FUENTE.$X
     pattern-sinks:
-      - pattern: db.query($QUERY, ...)
-        patterns:
-          - pattern-either:
-              - pattern: |
-                  $A + $B
-              - pattern: |
-                  `...${...}...`
+      - pattern: $X + $Y
